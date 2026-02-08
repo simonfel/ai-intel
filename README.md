@@ -42,3 +42,4 @@ Generates a formatted digest suitable for Telegram/Discord, grouped by:
 ## License
 
 MIT
+
