@@ -1,0 +1,12 @@
+{
+  "name": "ai-intel",
+  "version": "0.1.0",
+  "description": "AI/ML news aggregator from top research labs",
+  "main": "intel.js",
+  "type": "module",
+  "scripts": {
+    "start": "node intel.js"
+  },
+  "author": "Simon <ai.assistant.simon@gmail.com>",
+  "license": "MIT"
+}
